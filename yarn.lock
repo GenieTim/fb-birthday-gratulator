@@ -368,7 +368,7 @@
     widest-line "^3.1.0"
     wrap-ansi "^7.0.0"
 
-"@oclif/core@^5.1.17", "@oclif/core@^5.1.18":
+"@oclif/core@^5.1.18":
   version "5.1.18"
   resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.18.tgz#808caf87e5d8feacf4aa239351ef6a1cd5031c35"
   integrity sha512-+xOC24L+EkmOD6dag7+8YVwg3gBZMLwGfy5AvUB8u3tCyAy1y4oeg0xRczAHbNHeLdGLhmQNnDX5oBP6a7UHKg==
@@ -398,16 +398,16 @@
   integrity sha512-Ups2dShK52xXa8w6iBWLgcjPJWjais6KPJQq3gQ/88AY6BXoTX+MIGFPrWQO1KLMiQfoTpcLnUwloN4brrVUHw==
 
 "@oclif/plugin-help@^7.0.14":
-  version "7.0.14"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-help/-/plugin-help-7.0.14.tgz#973d2bbc34f56580db6d40c7d0cb6cc81c2a8ab0"
-  integrity sha512-WnwD2sgjhAE4BBXB620Sz4rDIuR+hMWOu6yKm6FdQaelDK1LG9BbTzyORqJSVtw8mFypfflH75AitEqNSNRNZA==
+  version "7.0.16"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-help/-/plugin-help-7.0.16.tgz#8d702e2464ad5afeb4c834dba2cb2c0b84b55adf"
+  integrity sha512-wVbeYWfBsv6Oe5+pVEweVMHUiaY0BN98liGQcV0wXsU2CaNC0M2ne3LJazqoCoUeeE8ZN5NrfVKX6S9HdyhO0w==
   dependencies:
-    "@oclif/core" "^5.1.17"
+    "@oclif/core" "^5.1.18"
 
 "@oclif/plugin-version@^3.0.16":
-  version "3.0.16"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-version/-/plugin-version-3.0.16.tgz#5069abb9bc63177a6ef31f90e3842cd081528f16"
-  integrity sha512-tkmJVrKS9f0ss1sD8/1mUZ1dkuaBDX5uuG76xYXrA0i2oioxXCOd9gKI1vkIDGRH6GlMdtxlqD6LVw9oEU3+Eg==
+  version "3.0.17"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-version/-/plugin-version-3.0.17.tgz#2e7425f67a197c115dbf69e468cf79d0df615e1f"
+  integrity sha512-ATc1c82ArcALX9R/660ZGhboImn8S8cURwV6dc6aHmZirkPZDyUaLUekoOr5s+S1Uj5zsk5zJuAm0iJt0SqB/g==
   dependencies:
     "@oclif/core" "^5.1.18"
     ansis "^3.17.0"
