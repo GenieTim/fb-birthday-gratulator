@@ -13,7 +13,7 @@
     "@oclif/plugin-version": "^3.0.16",
     "cli-ux": "^6.0.9",
     "croner": "^11.2.0",
-    "launch-editor": "^2.14.2",
+    "launch-editor": "^3.0.0",
     "playwright": "^1.66.1",
     "playwright-addons": "Niek/playwright-addons#master"
   },
